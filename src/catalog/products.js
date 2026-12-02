@@ -774,71 +774,6 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-008-DARK-HEATHER-L",
-      "price": 5999,
-      "options": {
-        "color": "Dark Heather",
-        "size": "L"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11902
-      }
-    },
-    {
-      "sku": "SCT-008-SAND-XL",
-      "price": 5999,
-      "options": {
-        "size": "XL",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 12055
-      }
-    },
-    {
-      "sku": "SCT-008-SAND-M",
-      "price": 5999,
-      "options": {
-        "color": "Sand",
-        "size": "M"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 12053
-      }
-    },
-    {
-      "sku": "SCT-008-DARK-HEATHER-XL",
-      "price": 5999,
-      "options": {
-        "size": "XL",
-        "color": "Dark Heather"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11905
-      }
-    },
-    {
-      "sku": "SCT-008-SAND-L",
-      "price": 5999,
-      "options": {
-        "size": "L",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 12052
-      }
-    },
-    {
       "sku": "SCT-008-BLACK-S",
       "price": 5999,
       "options": {
@@ -849,32 +784,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b099e60256ae01d6d0dd8b4",
         "variantId": 12126
-      }
-    },
-    {
-      "sku": "SCT-008-SAND-S",
-      "price": 5999,
-      "options": {
-        "color": "Sand",
-        "size": "S"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 12054
-      }
-    },
-    {
-      "sku": "SCT-008-DARK-HEATHER-S",
-      "price": 5999,
-      "options": {
-        "color": "Dark Heather",
-        "size": "S"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11904
       }
     },
     {
@@ -904,97 +813,6 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-008-DARK-HEATHER-M",
-      "price": 5999,
-      "options": {
-        "color": "Dark Heather",
-        "size": "M"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11903
-      }
-    },
-    {
-      "sku": "SCT-008-BROWN-SAVANA-S",
-      "price": 5999,
-      "options": {
-        "color": "Brown Savana",
-        "size": "S"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11862
-      }
-    },
-    {
-      "sku": "SCT-008-BROWN-SAVANA-M",
-      "price": 5999,
-      "options": {
-        "color": "Brown Savana",
-        "size": "M"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11861
-      }
-    },
-    {
-      "sku": "SCT-008-BROWN-SAVANA-L",
-      "price": 5999,
-      "options": {
-        "size": "L",
-        "color": "Brown Savana"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11860
-      }
-    },
-    {
-      "sku": "SCT-008-BROWN-SAVANA-XL",
-      "price": 5999,
-      "options": {
-        "color": "Brown Savana",
-        "size": "XL"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11863
-      }
-    },
-    {
-      "sku": "SCT-008-DARK-HEATHER-2XL",
-      "price": 5999,
-      "options": {
-        "color": "Dark Heather",
-        "size": "2XL"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11906
-      }
-    },
-    {
-      "sku": "SCT-008-SAND-2XL",
-      "price": 5999,
-      "options": {
-        "color": "Sand",
-        "size": "2XL"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 12056
-      }
-    },
-    {
       "sku": "SCT-008-BLACK-2XL",
       "price": 5999,
       "options": {
@@ -1005,19 +823,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b099e60256ae01d6d0dd8b4",
         "variantId": 12128
-      }
-    },
-    {
-      "sku": "SCT-008-BROWN-SAVANA-2XL",
-      "price": 5999,
-      "options": {
-        "color": "Brown Savana",
-        "size": "2XL"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b099e60256ae01d6d0dd8b4",
-        "variantId": 11864
       }
     }
   ]
@@ -1037,6 +842,32 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b099f2a256ae01d6d0dd9e2",
         "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-009-WHITE-S",
+      "price": 5999,
+      "options": {
+        "size": "S",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b099f2a256ae01d6d0dd9e2",
+        "variantId": 12102
+      }
+    },
+    {
+      "sku": "SCT-009-WHITE-XL",
+      "price": 5999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b099f2a256ae01d6d0dd9e2",
+        "variantId": 12103
       }
     },
     {
@@ -1076,6 +907,45 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b099f2a256ae01d6d0dd9e2",
         "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-009-WHITE-L",
+      "price": 5999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b099f2a256ae01d6d0dd9e2",
+        "variantId": 12100
+      }
+    },
+    {
+      "sku": "SCT-009-WHITE-M",
+      "price": 5999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b099f2a256ae01d6d0dd9e2",
+        "variantId": 12101
+      }
+    },
+    {
+      "sku": "SCT-009-WHITE-2XL",
+      "price": 5999,
+      "options": {
+        "size": "2XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b099f2a256ae01d6d0dd9e2",
+        "variantId": 12104
       }
     },
     {
@@ -3672,6 +3542,142 @@ export const catalogProducts = [
       "fulfillment": {
         "provider": "printify",
         "productId": "6b0d9c93ad82a9bca003773b",
+        "variantId": 12056
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-029",
+  "name": "S. CRISTOFORO — VINTAGE CREST EMBLEM CHOSEN BOXY TEE",
+  "variants": [
+    {
+      "sku": "SCT-029-SAND-XL",
+      "price": 3999,
+      "options": {
+        "size": "XL",
+        "color": "Sand"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12055
+      }
+    },
+    {
+      "sku": "SCT-029-SAND-M",
+      "price": 3999,
+      "options": {
+        "color": "Sand",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12053
+      }
+    },
+    {
+      "sku": "SCT-029-WHITE-S",
+      "price": 3999,
+      "options": {
+        "size": "S",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12102
+      }
+    },
+    {
+      "sku": "SCT-029-WHITE-XL",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12103
+      }
+    },
+    {
+      "sku": "SCT-029-SAND-L",
+      "price": 3999,
+      "options": {
+        "size": "L",
+        "color": "Sand"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12052
+      }
+    },
+    {
+      "sku": "SCT-029-SAND-S",
+      "price": 3999,
+      "options": {
+        "color": "Sand",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12054
+      }
+    },
+    {
+      "sku": "SCT-029-WHITE-L",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12100
+      }
+    },
+    {
+      "sku": "SCT-029-WHITE-M",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12101
+      }
+    },
+    {
+      "sku": "SCT-029-WHITE-2XL",
+      "price": 3999,
+      "options": {
+        "size": "2XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
+        "variantId": 12104
+      }
+    },
+    {
+      "sku": "SCT-029-SAND-2XL",
+      "price": 3999,
+      "options": {
+        "color": "Sand",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b0dbddd2f74cb416d0e2f63",
         "variantId": 12056
       }
     }
