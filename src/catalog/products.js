@@ -3960,7 +3960,7 @@ export const catalogProducts = [
   "name": "S. CRISTOFORO – SIGNATURE HERITAGE COLOR BLOCK TRACK PANTS",
   "variants": [
     {
-      "sku": "SCT-032-WHITE-S",
+      "sku": "SCT-032-BLACK-S",
       "price": 3499,
       "options": {
         "color": "White",
@@ -3973,7 +3973,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-032-WHITE-M",
+      "sku": "SCT-032-BLACK-M",
       "price": 3499,
       "options": {
         "color": "White",
@@ -3986,7 +3986,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-032-WHITE-L",
+      "sku": "SCT-032-BLACK-L",
       "price": 3499,
       "options": {
         "color": "White",
@@ -3999,7 +3999,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-032-WHITE-XL",
+      "sku": "SCT-032-BLACK-XL",
       "price": 3499,
       "options": {
         "color": "White",
@@ -4012,7 +4012,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-032-WHITE-2XL",
+      "sku": "SCT-032-BLACK-2XL",
       "price": 3499,
       "options": {
         "color": "White",
@@ -4025,7 +4025,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-032-WHITE-3XL",
+      "sku": "SCT-032-BLACK-3XL",
       "price": 3499,
       "options": {
         "color": "White",
@@ -4044,7 +4044,7 @@ export const catalogProducts = [
   "name": "S. CRISTOFORO – SIGNATURE HERITAGE COLOR BLOCK TRACKSUIT",
   "variants": [
     {
-      "sku": "SCT-033-WHITE-S",
+      "sku": "SCT-033-BLACK-S",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4057,7 +4057,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-033-WHITE-M",
+      "sku": "SCT-033-BLACK-M",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4070,7 +4070,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-033-WHITE-L",
+      "sku": "SCT-033-BLACK-L",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4083,7 +4083,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-033-WHITE-XL",
+      "sku": "SCT-033-BLACK-XL",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4096,7 +4096,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-033-WHITE-2XL",
+      "sku": "SCT-033-BLACK-2XL",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4109,7 +4109,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-033-WHITE-3XL",
+      "sku": "SCT-033-BLACK-3XL",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4199,7 +4199,7 @@ export const catalogProducts = [
   "name": "S. CRISTOFORO – FEDE E FORZA VINTAGE WASH SWEATPANTS",
   "variants": [
     {
-      "sku": "SCT-035-WHITE-S",
+      "sku": "SCT-035-BLACK-S",
       "price": 3999,
       "options": {
         "color": "White",
@@ -4212,7 +4212,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-035-WHITE-M",
+      "sku": "SCT-035-BLACK-M",
       "price": 3999,
       "options": {
         "color": "White",
@@ -4225,7 +4225,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-035-WHITE-L",
+      "sku": "SCT-035-BLACK-L",
       "price": 3999,
       "options": {
         "color": "White",
@@ -4238,7 +4238,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-035-WHITE-XL",
+      "sku": "SCT-035-BLACK-XL",
       "price": 3999,
       "options": {
         "color": "White",
@@ -4251,7 +4251,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-035-WHITE-2XL",
+      "sku": "SCT-035-BLACK-2XL",
       "price": 3999,
       "options": {
         "color": "White",
@@ -4264,7 +4264,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-035-WHITE-3XL",
+      "sku": "SCT-035-BLACK-3XL",
       "price": 3999,
       "options": {
         "color": "White",
@@ -4283,7 +4283,7 @@ export const catalogProducts = [
   "name": "S. CRISTOFORO – FEDE E FORZA VINTAGE WASH SWEATSUIT",
   "variants": [
     {
-      "sku": "SCT-036-WHITE-S",
+      "sku": "SCT-036-BLACK-S",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4296,7 +4296,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-036-WHITE-M",
+      "sku": "SCT-036-BLACK-M",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4309,7 +4309,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-036-WHITE-L",
+      "sku": "SCT-036-BLACK-L",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4322,7 +4322,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-036-WHITE-XL",
+      "sku": "SCT-036-BLACK-XL",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4335,7 +4335,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-036-WHITE-2XL",
+      "sku": "SCT-036-BLACK-2XL",
       "price": 9999,
       "options": {
         "color": "White",
@@ -4348,7 +4348,7 @@ export const catalogProducts = [
       }
     },
     {
-      "sku": "SCT-036-WHITE-3XL",
+      "sku": "SCT-036-BLACK-3XL",
       "price": 9999,
       "options": {
         "color": "White",
