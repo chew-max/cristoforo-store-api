@@ -3682,6 +3682,685 @@ export const catalogProducts = [
       }
     }
   ]
+},
+{
+  "id": "SCT-030",
+  "name": "S.CRISTOFORO - PATRONUS VIATORUM TEE",
+  "variants": [
+    {
+      "sku": "SCT-030-BLACK-M",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-030-SAND-XL",
+      "price": 3999,
+      "options": {
+        "size": "XL",
+        "color": "Sand"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12055
+      }
+    },
+    {
+      "sku": "SCT-030-SAND-M",
+      "price": 3999,
+      "options": {
+        "color": "Sand",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12053
+      }
+    },
+    {
+      "sku": "SCT-030-WHITE-S",
+      "price": 3999,
+      "options": {
+        "size": "S",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12102
+      }
+    },
+    {
+      "sku": "SCT-030-WHITE-XL",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12103
+      }
+    },
+    {
+      "sku": "SCT-030-SAND-L",
+      "price": 3999,
+      "options": {
+        "size": "L",
+        "color": "Sand"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12052
+      }
+    },
+    {
+      "sku": "SCT-030-BLACK-S",
+      "price": 3999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-030-SAND-S",
+      "price": 3999,
+      "options": {
+        "color": "Sand",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12054
+      }
+    },
+    {
+      "sku": "SCT-030-BLACK-L",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-030-BLACK-XL",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-030-WHITE-L",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12100
+      }
+    },
+    {
+      "sku": "SCT-030-WHITE-M",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12101
+      }
+    },
+    {
+      "sku": "SCT-030-WHITE-2XL",
+      "price": 3999,
+      "options": {
+        "size": "2XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12104
+      }
+    },
+    {
+      "sku": "SCT-030-SAND-2XL",
+      "price": 3999,
+      "options": {
+        "color": "Sand",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12056
+      }
+    },
+    {
+      "sku": "SCT-030-BLACK-2XL",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b10329d8f3fecd56d0aa268",
+        "variantId": 12128
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-031",
+  "name": "S. CRISTOFORO – SIGNATURE HERITAGE COLOR BLOCK TRACK JACKET",
+  "variants": [
+    {
+      "sku": "SCT-031-BLACK-M",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b11fcc1d3f3b93a9d0a3d22",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-031-BLACK-S",
+      "price": 5999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b11fcc1d3f3b93a9d0a3d22",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-031-BLACK-L",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b11fcc1d3f3b93a9d0a3d22",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-031-BLACK-XL",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b11fcc1d3f3b93a9d0a3d22",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-031-BLACK-2XL",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b11fcc1d3f3b93a9d0a3d22",
+        "variantId": 12128
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-032",
+  "name": "S. CRISTOFORO – SIGNATURE HERITAGE COLOR BLOCK TRACK PANTS",
+  "variants": [
+    {
+      "sku": "SCT-032-WHITE-S",
+      "price": 3499,
+      "options": {
+        "color": "White",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b120aff8c16713132059a90",
+        "variantId": 253674
+      }
+    },
+    {
+      "sku": "SCT-032-WHITE-M",
+      "price": 3499,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b120aff8c16713132059a90",
+        "variantId": 253675
+      }
+    },
+    {
+      "sku": "SCT-032-WHITE-L",
+      "price": 3499,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b120aff8c16713132059a90",
+        "variantId": 253676
+      }
+    },
+    {
+      "sku": "SCT-032-WHITE-XL",
+      "price": 3499,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b120aff8c16713132059a90",
+        "variantId": 253677
+      }
+    },
+    {
+      "sku": "SCT-032-WHITE-2XL",
+      "price": 3499,
+      "options": {
+        "color": "White",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b120aff8c16713132059a90",
+        "variantId": 253678
+      }
+    },
+    {
+      "sku": "SCT-032-WHITE-3XL",
+      "price": 3499,
+      "options": {
+        "color": "White",
+        "size": "3XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b120aff8c16713132059a90",
+        "variantId": 253679
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-033",
+  "name": "S. CRISTOFORO – SIGNATURE HERITAGE COLOR BLOCK TRACKSUIT",
+  "variants": [
+    {
+      "sku": "SCT-033-WHITE-S",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cacc97cc71cd4d058ee0",
+        "variantId": 253674
+      }
+    },
+    {
+      "sku": "SCT-033-WHITE-M",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cacc97cc71cd4d058ee0",
+        "variantId": 253675
+      }
+    },
+    {
+      "sku": "SCT-033-WHITE-L",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cacc97cc71cd4d058ee0",
+        "variantId": 253676
+      }
+    },
+    {
+      "sku": "SCT-033-WHITE-XL",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cacc97cc71cd4d058ee0",
+        "variantId": 253677
+      }
+    },
+    {
+      "sku": "SCT-033-WHITE-2XL",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cacc97cc71cd4d058ee0",
+        "variantId": 253678
+      }
+    },
+    {
+      "sku": "SCT-033-WHITE-3XL",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "3XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cacc97cc71cd4d058ee0",
+        "variantId": 253679
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-034",
+  "name": "S. CRISTOFORO – FEDE E FORZA VINTAGE DISTRESSED HOODIE",
+  "variants": [
+    {
+      "sku": "SCT-034-BLACK-M",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cd1311c122c89309af8d",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-034-BLACK-S",
+      "price": 5999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cd1311c122c89309af8d",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-034-BLACK-L",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cd1311c122c89309af8d",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-034-BLACK-XL",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cd1311c122c89309af8d",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-034-BLACK-2XL",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12cd1311c122c89309af8d",
+        "variantId": 12128
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-035",
+  "name": "S. CRISTOFORO – FEDE E FORZA VINTAGE WASH SWEATPANTS",
+  "variants": [
+    {
+      "sku": "SCT-035-WHITE-S",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d3a711c122c89309b977",
+        "variantId": 253674
+      }
+    },
+    {
+      "sku": "SCT-035-WHITE-M",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d3a711c122c89309b977",
+        "variantId": 253675
+      }
+    },
+    {
+      "sku": "SCT-035-WHITE-L",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d3a711c122c89309b977",
+        "variantId": 253676
+      }
+    },
+    {
+      "sku": "SCT-035-WHITE-XL",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d3a711c122c89309b977",
+        "variantId": 253677
+      }
+    },
+    {
+      "sku": "SCT-035-WHITE-2XL",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d3a711c122c89309b977",
+        "variantId": 253678
+      }
+    },
+    {
+      "sku": "SCT-035-WHITE-3XL",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "3XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d3a711c122c89309b977",
+        "variantId": 253679
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-036",
+  "name": "S. CRISTOFORO – FEDE E FORZA VINTAGE WASH SWEATSUIT",
+  "variants": [
+    {
+      "sku": "SCT-036-WHITE-S",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d775e78cf83f7904320a",
+        "variantId": 253674
+      }
+    },
+    {
+      "sku": "SCT-036-WHITE-M",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d775e78cf83f7904320a",
+        "variantId": 253675
+      }
+    },
+    {
+      "sku": "SCT-036-WHITE-L",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d775e78cf83f7904320a",
+        "variantId": 253676
+      }
+    },
+    {
+      "sku": "SCT-036-WHITE-XL",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d775e78cf83f7904320a",
+        "variantId": 253677
+      }
+    },
+    {
+      "sku": "SCT-036-WHITE-2XL",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d775e78cf83f7904320a",
+        "variantId": 253678
+      }
+    },
+    {
+      "sku": "SCT-036-WHITE-3XL",
+      "price": 9999,
+      "options": {
+        "color": "White",
+        "size": "3XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b12d775e78cf83f7904320a",
+        "variantId": 253679
+      }
+    }
+  ]
 }
 
 ];
