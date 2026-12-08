@@ -1713,32 +1713,6 @@ export const catalogProducts = [
   "name": "S.CRISTOFORO - KNIGHT OFFERS ROSE TO REGAL QUEEN",
   "variants": [
     {
-      "sku": "SCT-015-SAND-XL",
-      "price": 3999,
-      "options": {
-        "size": "XL",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d787af02fbd9aa907c471",
-        "variantId": 12055
-      }
-    },
-    {
-      "sku": "SCT-015-SAND-M",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "M"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d787af02fbd9aa907c471",
-        "variantId": 12053
-      }
-    },
-    {
       "sku": "SCT-015-WHITE-S",
       "price": 3999,
       "options": {
@@ -1762,32 +1736,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b0d787af02fbd9aa907c471",
         "variantId": 12103
-      }
-    },
-    {
-      "sku": "SCT-015-SAND-L",
-      "price": 3999,
-      "options": {
-        "size": "L",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d787af02fbd9aa907c471",
-        "variantId": 12052
-      }
-    },
-    {
-      "sku": "SCT-015-SAND-S",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "S"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d787af02fbd9aa907c471",
-        "variantId": 12054
       }
     },
     {
@@ -1828,19 +1776,6 @@ export const catalogProducts = [
         "productId": "6b0d787af02fbd9aa907c471",
         "variantId": 12104
       }
-    },
-    {
-      "sku": "SCT-015-SAND-2XL",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "2XL"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d787af02fbd9aa907c471",
-        "variantId": 12056
-      }
     }
   ]
 },
@@ -1848,32 +1783,6 @@ export const catalogProducts = [
   "id": "SCT-016",
   "name": "S.CRISTOFORO - A KNIGHTS ROSE FOR THE QUEEN",
   "variants": [
-    {
-      "sku": "SCT-016-SAND-XL",
-      "price": 3999,
-      "options": {
-        "size": "XL",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d796680d911e1b60db69d",
-        "variantId": 12055
-      }
-    },
-    {
-      "sku": "SCT-016-SAND-M",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "M"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d796680d911e1b60db69d",
-        "variantId": 12053
-      }
-    },
     {
       "sku": "SCT-016-WHITE-S",
       "price": 3999,
@@ -1898,32 +1807,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b0d796680d911e1b60db69d",
         "variantId": 12103
-      }
-    },
-    {
-      "sku": "SCT-016-SAND-L",
-      "price": 3999,
-      "options": {
-        "size": "L",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d796680d911e1b60db69d",
-        "variantId": 12052
-      }
-    },
-    {
-      "sku": "SCT-016-SAND-S",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "S"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d796680d911e1b60db69d",
-        "variantId": 12054
       }
     },
     {
@@ -1963,19 +1846,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b0d796680d911e1b60db69d",
         "variantId": 12104
-      }
-    },
-    {
-      "sku": "SCT-016-SAND-2XL",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "2XL"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d796680d911e1b60db69d",
-        "variantId": 12056
       }
     }
   ]
@@ -2121,32 +1991,6 @@ export const catalogProducts = [
   "name": "S. CRISTOFORO — REGAL REDHEAD GOLDEN CLOAK",
   "variants": [
     {
-      "sku": "SCT-018-SAND-XL",
-      "price": 3999,
-      "options": {
-        "size": "XL",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7b44f053031a1f08363a",
-        "variantId": 12055
-      }
-    },
-    {
-      "sku": "SCT-018-SAND-M",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "M"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7b44f053031a1f08363a",
-        "variantId": 12053
-      }
-    },
-    {
       "sku": "SCT-018-WHITE-S",
       "price": 3999,
       "options": {
@@ -2170,32 +2014,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b0d7b44f053031a1f08363a",
         "variantId": 12103
-      }
-    },
-    {
-      "sku": "SCT-018-SAND-L",
-      "price": 3999,
-      "options": {
-        "size": "L",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7b44f053031a1f08363a",
-        "variantId": 12052
-      }
-    },
-    {
-      "sku": "SCT-018-SAND-S",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "S"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7b44f053031a1f08363a",
-        "variantId": 12054
       }
     },
     {
@@ -2235,19 +2053,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b0d7b44f053031a1f08363a",
         "variantId": 12104
-      }
-    },
-    {
-      "sku": "SCT-018-SAND-2XL",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "2XL"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7b44f053031a1f08363a",
-        "variantId": 12056
       }
     }
   ]
@@ -2393,32 +2198,6 @@ export const catalogProducts = [
   "name": "S.CRISTOFORO - REGAL BAROQUE FANTASY PORTRAIT",
   "variants": [
     {
-      "sku": "SCT-020-SAND-XL",
-      "price": 3999,
-      "options": {
-        "size": "XL",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7c41402e797e50070cf3",
-        "variantId": 12055
-      }
-    },
-    {
-      "sku": "SCT-020-SAND-M",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "M"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7c41402e797e50070cf3",
-        "variantId": 12053
-      }
-    },
-    {
       "sku": "SCT-020-WHITE-S",
       "price": 3999,
       "options": {
@@ -2442,32 +2221,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b0d7c41402e797e50070cf3",
         "variantId": 12103
-      }
-    },
-    {
-      "sku": "SCT-020-SAND-L",
-      "price": 3999,
-      "options": {
-        "size": "L",
-        "color": "Sand"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7c41402e797e50070cf3",
-        "variantId": 12052
-      }
-    },
-    {
-      "sku": "SCT-020-SAND-S",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "S"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7c41402e797e50070cf3",
-        "variantId": 12054
       }
     },
     {
@@ -2507,19 +2260,6 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b0d7c41402e797e50070cf3",
         "variantId": 12104
-      }
-    },
-    {
-      "sku": "SCT-020-SAND-2XL",
-      "price": 3999,
-      "options": {
-        "color": "Sand",
-        "size": "2XL"
-      },
-      "fulfillment": {
-        "provider": "printify",
-        "productId": "6b0d7c41402e797e50070cf3",
-        "variantId": 12056
       }
     }
   ]
@@ -4358,6 +4098,834 @@ export const catalogProducts = [
         "provider": "printify",
         "productId": "6b12d775e78cf83f7904320a",
         "variantId": 253679
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-037",
+  "name": "S.CRISTOFORO - NEX GEN FEDE E FORZA HOODIE",
+  "variants": [
+    {
+      "sku": "SCT-037-BLACK-M",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-037-DARK-HEATHER-L",
+      "price": 5999,
+      "options": {
+        "color": "Dark Heather",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11902
+      }
+    },
+    {
+      "sku": "SCT-037-SAND-XL",
+      "price": 5999,
+      "options": {
+        "size": "XL",
+        "color": "Sand"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12055
+      }
+    },
+    {
+      "sku": "SCT-037-SAND-M",
+      "price": 5999,
+      "options": {
+        "color": "Sand",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12053
+      }
+    },
+    {
+      "sku": "SCT-037-DARK-HEATHER-XL",
+      "price": 5999,
+      "options": {
+        "size": "XL",
+        "color": "Dark Heather"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11905
+      }
+    },
+    {
+      "sku": "SCT-037-SAND-L",
+      "price": 5999,
+      "options": {
+        "size": "L",
+        "color": "Sand"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12052
+      }
+    },
+    {
+      "sku": "SCT-037-BLACK-S",
+      "price": 5999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-037-SAND-S",
+      "price": 5999,
+      "options": {
+        "color": "Sand",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12054
+      }
+    },
+    {
+      "sku": "SCT-037-DARK-HEATHER-S",
+      "price": 5999,
+      "options": {
+        "color": "Dark Heather",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11904
+      }
+    },
+    {
+      "sku": "SCT-037-BLACK-L",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-037-BLACK-XL",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-037-DARK-HEATHER-M",
+      "price": 5999,
+      "options": {
+        "color": "Dark Heather",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11903
+      }
+    },
+    {
+      "sku": "SCT-037-BROWN-SAVANA-S",
+      "price": 5999,
+      "options": {
+        "color": "Brown Savana",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11862
+      }
+    },
+    {
+      "sku": "SCT-037-BROWN-SAVANA-M",
+      "price": 5999,
+      "options": {
+        "color": "Brown Savana",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11861
+      }
+    },
+    {
+      "sku": "SCT-037-BROWN-SAVANA-L",
+      "price": 5999,
+      "options": {
+        "size": "L",
+        "color": "Brown Savana"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11860
+      }
+    },
+    {
+      "sku": "SCT-037-BROWN-SAVANA-XL",
+      "price": 5999,
+      "options": {
+        "color": "Brown Savana",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11863
+      }
+    },
+    {
+      "sku": "SCT-037-DARK-HEATHER-2XL",
+      "price": 5999,
+      "options": {
+        "color": "Dark Heather",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11906
+      }
+    },
+    {
+      "sku": "SCT-037-SAND-2XL",
+      "price": 5999,
+      "options": {
+        "color": "Sand",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12056
+      }
+    },
+    {
+      "sku": "SCT-037-BLACK-2XL",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 12128
+      }
+    },
+    {
+      "sku": "SCT-037-BROWN-SAVANA-2XL",
+      "price": 5999,
+      "options": {
+        "color": "Brown Savana",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b173a558ffd118fb90f533c",
+        "variantId": 11864
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-038",
+  "name": "S. CRISTOFORO — WREATH LOGO SIGNATURE BOXY TEE",
+  "variants": [
+    {
+      "sku": "SCT-038-WHITE-S",
+      "price": 3999,
+      "options": {
+        "size": "S",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1769282ce6d3354b04e154",
+        "variantId": 12102
+      }
+    },
+    {
+      "sku": "SCT-038-WHITE-XL",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1769282ce6d3354b04e154",
+        "variantId": 12103
+      }
+    },
+    {
+      "sku": "SCT-038-WHITE-L",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1769282ce6d3354b04e154",
+        "variantId": 12100
+      }
+    },
+    {
+      "sku": "SCT-038-WHITE-M",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1769282ce6d3354b04e154",
+        "variantId": 12101
+      }
+    },
+    {
+      "sku": "SCT-038-WHITE-2XL",
+      "price": 3999,
+      "options": {
+        "size": "2XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1769282ce6d3354b04e154",
+        "variantId": 12104
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-039",
+  "name": "S. CRISTOFORO — VINTAGE SACRED CROSS SIGNATURE TEE",
+  "variants": [
+    {
+      "sku": "SCT-039-BLACK-M",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b188513501424d3fb07c768",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-039-BLACK-S",
+      "price": 4999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b188513501424d3fb07c768",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-039-BLACK-L",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b188513501424d3fb07c768",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-039-BLACK-XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b188513501424d3fb07c768",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-039-BLACK-2XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b188513501424d3fb07c768",
+        "variantId": 12128
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-040",
+  "name": "S. CRISTOFORO — FEDE E FORZA CRIMSON ROSE TEE",
+  "variants": [
+    {
+      "sku": "SCT-040-BLACK-M",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b181d686bce45765a00ae26",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-040-BLACK-S",
+      "price": 4999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b181d686bce45765a00ae26",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-040-BLACK-L",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b181d686bce45765a00ae26",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-040-BLACK-XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b181d686bce45765a00ae26",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-040-BLACK-2XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b181d686bce45765a00ae26",
+        "variantId": 12128
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-041",
+  "name": "S. CRISTOFORO — CARRY YOUR PURPOSE VINTAGE TEE",
+  "variants": [
+    {
+      "sku": "SCT-041-BLACK-M",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18229e62ffed5d440b85ae",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-041-BLACK-S",
+      "price": 4999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18229e62ffed5d440b85ae",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-041-BLACK-L",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18229e62ffed5d440b85ae",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-041-BLACK-XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18229e62ffed5d440b85ae",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-041-BLACK-2XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18229e62ffed5d440b85ae",
+        "variantId": 12128
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-042",
+  "name": "S. CRISTOFORO — PORTA LA TUA FEDE HERITAGE TEE",
+  "variants": [
+    {
+      "sku": "SCT-042-WHITE-S",
+      "price": 3999,
+      "options": {
+        "size": "S",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18275162ffed5d440b8bff",
+        "variantId": 12102
+      }
+    },
+    {
+      "sku": "SCT-042-WHITE-XL",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18275162ffed5d440b8bff",
+        "variantId": 12103
+      }
+    },
+    {
+      "sku": "SCT-042-WHITE-L",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18275162ffed5d440b8bff",
+        "variantId": 12100
+      }
+    },
+    {
+      "sku": "SCT-042-WHITE-M",
+      "price": 3999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18275162ffed5d440b8bff",
+        "variantId": 12101
+      }
+    },
+    {
+      "sku": "SCT-042-WHITE-2XL",
+      "price": 3999,
+      "options": {
+        "size": "2XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18275162ffed5d440b8bff",
+        "variantId": 12104
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-043",
+  "name": "S. CRISTOFORO — FAITH BEYOND SIGHT VINTAGE TEE",
+  "variants": [
+    {
+      "sku": "SCT-043-BLACK-M",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18382f2c0eeef74f00cdcd",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-043-BLACK-S",
+      "price": 4999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18382f2c0eeef74f00cdcd",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-043-BLACK-L",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18382f2c0eeef74f00cdcd",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-043-BLACK-XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18382f2c0eeef74f00cdcd",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-043-BLACK-2XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b18382f2c0eeef74f00cdcd",
+        "variantId": 12128
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-044",
+  "name": "S. CRISTOFORO — SIGNATURE HERITAGE LOGO SWEATPANTS",
+  "variants": [
+    {
+      "sku": "SCT-044-BLACK-S",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 103932
+      }
+    },
+    {
+      "sku": "SCT-044-BLACK-M",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 103933
+      }
+    },
+    {
+      "sku": "SCT-044-BLACK-L",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 103934
+      }
+    },
+    {
+      "sku": "SCT-044-BLACK-XL",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 103935
+      }
+    },
+    {
+      "sku": "SCT-044-BLACK-2XL",
+      "price": 5999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 103936
+      }
+    },
+    {
+      "sku": "SCT-044-WHITE-S",
+      "price": 5999,
+      "options": {
+        "color": "White",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 253674
+      }
+    },
+    {
+      "sku": "SCT-044-WHITE-M",
+      "price": 5999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 253675
+      }
+    },
+    {
+      "sku": "SCT-044-WHITE-L",
+      "price": 5999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 253676
+      }
+    },
+    {
+      "sku": "SCT-044-WHITE-XL",
+      "price": 5999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 253677
+      }
+    },
+    {
+      "sku": "SCT-044-WHITE-2XL",
+      "price": 5999,
+      "options": {
+        "color": "White",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1836d48b89560bf00e0b02",
+        "variantId": 253678
       }
     }
   ]
