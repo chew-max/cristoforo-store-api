@@ -4929,6 +4929,77 @@ export const catalogProducts = [
       }
     }
   ]
+},
+{
+  "id": "SCT-045",
+  "name": "S. CRISTOFORO — FAITH BEYOND SIGHT VINTAGE SUPER DISTRESS TEE",
+  "variants": [
+    {
+      "sku": "SCT-045-BLACK-M",
+      "price": 1,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1ac2ce0e029f9c640488d4",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-045-BLACK-S",
+      "price": 1,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1ac2ce0e029f9c640488d4",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-045-BLACK-L",
+      "price": 1,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1ac2ce0e029f9c640488d4",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-045-BLACK-XL",
+      "price": 1,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1ac2ce0e029f9c640488d4",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-045-BLACK-2XL",
+      "price": 1,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b1ac2ce0e029f9c640488d4",
+        "variantId": 12128
+      }
+    }
+  ]
 }
 
 ];
