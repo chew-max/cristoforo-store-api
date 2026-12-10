@@ -4147,64 +4147,21 @@ export default {
 			);
           }
 
-          const order =
-            await env.DB.prepare(
-              `
-			SELECT
-			  payment_status,
-			  order_reference,
-			  customer_status_token
-			FROM orders
-			WHERE order_reference = ?
-			LIMIT 1
-              `
-            )
-              .bind(
-                queryReference
-              )
-              .first();
+          const order = await env.DB.prepare(
+            "SELECT payment_status, order_reference FROM orders WHERE order_reference = ? LIMIT 1"
+          ).bind(queryReference).first();
 
-          if (
-            order?.payment_status ===
-            "PAID"
-          ) {
-			const successUrl =
-			  new URL(
-				storeConfig.successUrl
-			  );
-
-			successUrl.searchParams.set(
-			  "order",
-			  order.order_reference
-			);
-
-			if (
-			  order.customer_status_token
-			) {
-			  successUrl.searchParams.set(
-				"token",
-				order.customer_status_token
-			  );
-			}
-
-			return paymentRedirect(
-			  successUrl.toString()
-			);
+          if (order?.payment_status === "PAID" || order?.payment_status === "PENDING") {
+            const processingUrl = new URL(storeConfig.successUrl);
+            processingUrl.pathname = processingUrl.pathname.replace(/success[/]?$/, "processing/");
+            processingUrl.search = "";
+            processingUrl.searchParams.set("order", order.order_reference);
+            return paymentRedirect(processingUrl.toString());
           }
 
-			const failedUrl =
-			  new URL(
-				storeConfig.failedUrl
-			  );
-
-			failedUrl.searchParams.set(
-			  "reason",
-			  "error"
-			);
-
-			return paymentRedirect(
-			  failedUrl.toString()
-			);
+          const failedUrl = new URL(storeConfig.failedUrl);
+          failedUrl.searchParams.set("reason", order?.payment_status === "FAILED" ? "declined" : "error");
+          return paymentRedirect(failedUrl.toString());
         } catch (error) {
 		console.error(
 		  "PAYMENT RETURN PAGE ERROR",

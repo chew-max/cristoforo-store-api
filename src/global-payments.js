@@ -687,7 +687,7 @@ export async function createHostedPaymentPage(
 			  usage_mode: "SINGLE",
 			  usage_limit: "1",
 			  reference,
-			  name: "Jekyll Commerce Checkout",
+			  name: `${env.STORE_NAME || "Online Store"} Checkout`,
 			  description: "Online store purchase",
 			  status: "ACTIVE",
 			  shippable: "NO",

@@ -13,6 +13,7 @@
 	"upload_source_maps": true,
 	"vars": {
 		"APP_ENV": "production",
+		"ENABLE_FREE_SHIPPING": "true",
 		"PAYMENT_ENV": "production",
 		"EMAIL_PROVIDER": "resend",
 		"STORE_NAME": "House of Cristoforo",

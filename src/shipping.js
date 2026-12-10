@@ -154,7 +154,7 @@ export async function calculateShipping(
       "standard",
 
     amount:
-      standard,
+      env.ENABLE_FREE_SHIPPING === "true" ? 0 : standard,
 
     availableMethods:
       quote
