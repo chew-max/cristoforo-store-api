@@ -17,7 +17,7 @@
 		"PAYMENT_ENV": "production",
 		"EMAIL_PROVIDER": "resend",
 		"STORE_NAME": "House of Cristoforo",
-		"STORE_EMAIL_FROM": "House of Cristoforo <onboarding@resend.dev>",
+		"STORE_EMAIL_FROM": "House of Cristoforo <orders@houseofcristoforo.mthpinnacle.store>",
 		"STORE_ADMIN_EMAIL": "info@mthpinnaclellc.com",
 		"FULFILLMENT_PROVIDER": "printify",
 		"STORE_CURRENCY": "USD",

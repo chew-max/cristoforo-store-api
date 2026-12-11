@@ -182,7 +182,7 @@ function buildButton(
           align="center"
           style="
             border-radius:8px;
-            background:#111827;
+            background:#171717;
           "
         >
           <a
@@ -192,7 +192,7 @@ function buildButton(
             style="
               display:inline-block;
               padding:14px 24px;
-              color:#ffffff;
+              color:#EDE2D4;
               text-decoration:none;
               font-size:15px;
               font-weight:700;
@@ -237,12 +237,12 @@ function buildEmailShell({
     style="
       margin:0;
       padding:0;
-      background:#f3f4f6;
+      background:#171717;
       font-family:
         Arial,
         Helvetica,
         sans-serif;
-      color:#111827;
+      color:#171717;
     "
   >
     <div
@@ -263,7 +263,7 @@ function buildEmailShell({
       role="presentation"
       style="
         width:100%;
-        background:#f3f4f6;
+        background:#171717;
       "
     >
       <tr>
@@ -291,19 +291,17 @@ function buildEmailShell({
                   font-size:20px;
                   line-height:1.3;
                   font-weight:800;
-                  color:#111827;
+                  color:#EDE2D4;
                 "
               >
-                ${escapeHtml(
-                  storeName
-                )}
+                <img src="https://houseofcristoforo.mthpinnacle.store/assets/images/email-logo.png" width="240" height="100" alt="${escapeHtml(storeName)}" style="display:block;width:240px;max-width:100%;height:auto;margin:0 auto;border:0;color:#EDE2D4;">
               </td>
             </tr>
 
             <tr>
               <td
                 style="
-                  background:#ffffff;
+                  background:#EDE2D4;
                   border-radius:14px;
                   overflow:hidden;
                   box-shadow:
@@ -313,10 +311,10 @@ function buildEmailShell({
               >
                 <div
                   style="
-                    height:5px;
-                    background:#111827;
-                    line-height:5px;
-                    font-size:5px;
+                    height:4px;
+                    background:#AD8B56;
+                    line-height:4px;
+                    font-size:4px;
                   "
                 >
                   &nbsp;
@@ -338,7 +336,7 @@ function buildEmailShell({
                             font-weight:700;
                             letter-spacing:1.2px;
                             text-transform:uppercase;
-                            color:#6b7280;
+                            color:#59534B;
                           "
                         >
                           ${escapeHtml(
@@ -352,9 +350,10 @@ function buildEmailShell({
                   <h1
                     style="
                       margin:0 0 12px;
+                      font-family:Georgia,Times New Roman,serif;
                       font-size:28px;
                       line-height:1.25;
-                      color:#111827;
+                      color:#171717;
                     "
                   >
                     ${escapeHtml(
@@ -367,7 +366,7 @@ function buildEmailShell({
                       margin:0 0 28px;
                       font-size:16px;
                       line-height:1.65;
-                      color:#4b5563;
+                      color:#4B453D;
                     "
                   >
                     ${escapeHtml(
@@ -387,9 +386,11 @@ function buildEmailShell({
                   padding:20px 24px 0;
                   font-size:12px;
                   line-height:1.6;
-                  color:#6b7280;
+                  color:#EDE2D4;
                 "
               >
+                <div style="font-family:Georgia,serif;font-size:20px;color:#EDE2D4;margin-bottom:8px;">Carry Your Purpose.</div>
+                <div style="font-size:11px;letter-spacing:2px;color:#AD8B56;margin-bottom:18px;">FEDE &middot; FORZA &middot; PROPOSITO</div>
                 ${escapeHtml(
                   footerText
                 )}
@@ -442,7 +443,7 @@ function buildOrderItemsHtml(
               style="
                 padding:16px 0;
                 border-bottom:
-                  1px solid #e5e7eb;
+                  1px solid #CFC1AE;
                 vertical-align:top;
               "
             >
@@ -451,7 +452,7 @@ function buildOrderItemsHtml(
                   font-size:15px;
                   line-height:1.4;
                   font-weight:700;
-                  color:#111827;
+                  color:#171717;
                 "
               >
                 ${escapeHtml(
@@ -467,7 +468,7 @@ function buildOrderItemsHtml(
                         margin-top:4px;
                         font-size:13px;
                         line-height:1.5;
-                        color:#6b7280;
+                        color:#59534B;
                       "
                     >
                       ${escapeHtml(
@@ -482,7 +483,7 @@ function buildOrderItemsHtml(
                 style="
                   margin-top:4px;
                   font-size:13px;
-                  color:#6b7280;
+                  color:#59534B;
                 "
               >
                 Qty:
@@ -497,12 +498,12 @@ function buildOrderItemsHtml(
               style="
                 padding:16px 0 16px 16px;
                 border-bottom:
-                  1px solid #e5e7eb;
+                  1px solid #CFC1AE;
                 vertical-align:top;
                 white-space:nowrap;
                 font-size:15px;
                 font-weight:600;
-                color:#111827;
+                color:#171717;
               "
             >
               ${formatMoney(
@@ -611,8 +612,8 @@ const storeName =
       style="
         margin-bottom:24px;
         padding:16px 18px;
-        background:#f9fafb;
-        border:1px solid #e5e7eb;
+        background:#F7F1E9;
+        border:1px solid #CFC1AE;
         border-radius:10px;
       "
     >
@@ -623,7 +624,7 @@ const storeName =
           font-weight:700;
           text-transform:uppercase;
           letter-spacing:.7px;
-          color:#6b7280;
+          color:#59534B;
         "
       >
         Order reference
@@ -633,7 +634,7 @@ const storeName =
         style="
           font-size:16px;
           font-weight:700;
-          color:#111827;
+          color:#171717;
         "
       >
         ${escapeHtml(
@@ -656,7 +657,7 @@ const storeName =
         style="
           margin:0 0 6px;
           font-size:18px;
-          color:#111827;
+          color:#171717;
         "
       >
         Order summary
@@ -688,7 +689,7 @@ const storeName =
         <td
           style="
             padding:5px 0;
-            color:#4b5563;
+            color:#4B453D;
           "
         >
           Merchandise
@@ -698,7 +699,7 @@ const storeName =
           align="right"
           style="
             padding:5px 0;
-            color:#111827;
+            color:#171717;
           "
         >
           ${formatMoney(
@@ -712,7 +713,7 @@ const storeName =
         <td
           style="
             padding:5px 0;
-            color:#4b5563;
+            color:#4B453D;
           "
         >
           Shipping
@@ -722,7 +723,7 @@ const storeName =
           align="right"
           style="
             padding:5px 0;
-            color:#111827;
+            color:#171717;
           "
         >
           ${formatMoney(
@@ -736,7 +737,7 @@ const storeName =
         <td
           style="
             padding:5px 0;
-            color:#4b5563;
+            color:#4B453D;
           "
         >
           Tax
@@ -746,7 +747,7 @@ const storeName =
           align="right"
           style="
             padding:5px 0;
-            color:#111827;
+            color:#171717;
           "
         >
           ${formatMoney(
@@ -761,7 +762,7 @@ const storeName =
           style="
             padding-top:14px;
             border-top:
-              1px solid #e5e7eb;
+              1px solid #CFC1AE;
             font-size:18px;
             font-weight:800;
           "
@@ -774,7 +775,7 @@ const storeName =
           style="
             padding-top:14px;
             border-top:
-              1px solid #e5e7eb;
+              1px solid #CFC1AE;
             font-size:18px;
             font-weight:800;
           "
@@ -792,14 +793,14 @@ const storeName =
         margin-top:30px;
         padding-top:24px;
         border-top:
-          1px solid #e5e7eb;
+          1px solid #CFC1AE;
       "
     >
       <h2
         style="
           margin:0 0 10px;
           font-size:16px;
-          color:#111827;
+          color:#171717;
         "
       >
         Shipping to
@@ -809,7 +810,7 @@ const storeName =
         style="
           font-size:14px;
           line-height:1.7;
-          color:#4b5563;
+          color:#4B453D;
         "
       >
         ${buildShippingAddressHtml(
@@ -916,6 +917,8 @@ function orderConfirmationText(
       (value) =>
         value !== null
     )
+
+    .concat(["", "Carry Your Purpose.", "FEDE · FORZA · PROPOSITO", config.storeName, "https://houseofcristoforo.mthpinnacle.store"])
     .join("\n");
 }
 
@@ -1011,8 +1014,8 @@ const storeName =
       style="
         margin-bottom:24px;
         padding:16px 18px;
-        background:#f9fafb;
-        border:1px solid #e5e7eb;
+        background:#F7F1E9;
+        border:1px solid #CFC1AE;
         border-radius:10px;
       "
     >
@@ -1023,7 +1026,7 @@ const storeName =
           font-weight:700;
           text-transform:uppercase;
           letter-spacing:.7px;
-          color:#6b7280;
+          color:#59534B;
         "
       >
         Order reference
@@ -1052,8 +1055,8 @@ const storeName =
           style="
             padding:10px 0;
             border-bottom:
-              1px solid #e5e7eb;
-            color:#6b7280;
+              1px solid #CFC1AE;
+            color:#59534B;
           "
         >
           Carrier
@@ -1064,7 +1067,7 @@ const storeName =
           style="
             padding:10px 0;
             border-bottom:
-              1px solid #e5e7eb;
+              1px solid #CFC1AE;
             font-weight:700;
           "
         >
@@ -1079,8 +1082,8 @@ const storeName =
           style="
             padding:10px 0;
             border-bottom:
-              1px solid #e5e7eb;
-            color:#6b7280;
+              1px solid #CFC1AE;
+            color:#59534B;
           "
         >
           Tracking number
@@ -1091,7 +1094,7 @@ const storeName =
           style="
             padding:10px 0;
             border-bottom:
-              1px solid #e5e7eb;
+              1px solid #CFC1AE;
             font-weight:700;
           "
         >
@@ -1112,7 +1115,7 @@ const storeName =
         margin-top:30px;
         padding-top:24px;
         border-top:
-          1px solid #e5e7eb;
+          1px solid #CFC1AE;
       "
     >
       <h2
@@ -1128,7 +1131,7 @@ const storeName =
         style="
           font-size:14px;
           line-height:1.7;
-          color:#4b5563;
+          color:#4B453D;
         "
       >
         ${buildShippingAddressHtml(
@@ -1185,6 +1188,8 @@ function shippingConfirmationText(
       (value) =>
         value !== null
     )
+
+    .concat(["", "Carry Your Purpose.", "FEDE · FORZA · PROPOSITO", config.storeName, "https://houseofcristoforo.mthpinnacle.store"])
     .join("\n");
 }
 
@@ -1267,8 +1272,8 @@ function deliveryConfirmationTemplate(
       style="
         margin-bottom:24px;
         padding:16px 18px;
-        background:#f9fafb;
-        border:1px solid #e5e7eb;
+        background:#F7F1E9;
+        border:1px solid #CFC1AE;
         border-radius:10px;
       "
     >
@@ -1279,7 +1284,7 @@ function deliveryConfirmationTemplate(
           font-weight:700;
           text-transform:uppercase;
           letter-spacing:.7px;
-          color:#6b7280;
+          color:#59534B;
         "
       >
         Order reference
@@ -1302,7 +1307,7 @@ function deliveryConfirmationTemplate(
         margin:0;
         font-size:15px;
         line-height:1.7;
-        color:#4b5563;
+        color:#4B453D;
       "
     >
       Your order has been marked as delivered.
@@ -1338,7 +1343,9 @@ function deliveryConfirmationText(
     `Order: ${order.order_reference}`,
     "",
     "We hope you enjoy your purchase."
-  ].join("\n");
+  ]
+    .concat(["", "Carry Your Purpose.", "FEDE · FORZA · PROPOSITO", config.storeName, "https://houseofcristoforo.mthpinnacle.store"])
+    .join("\n");
 }
 
 
@@ -1408,7 +1415,7 @@ function fulfillmentFailureTemplate(
 ) {
 const storeName =
   config.storeName;
-  
+
   const failureMessage =
     order.fulfillment_error ||
     "Unknown fulfillment failure";
@@ -1457,7 +1464,7 @@ const storeName =
         <td
           style="
             padding:8px 0;
-            color:#6b7280;
+            color:#59534B;
           "
         >
           Order
@@ -1480,7 +1487,7 @@ const storeName =
         <td
           style="
             padding:8px 0;
-            color:#6b7280;
+            color:#59534B;
           "
         >
           Order ID
@@ -1503,7 +1510,7 @@ const storeName =
         <td
           style="
             padding:8px 0;
-            color:#6b7280;
+            color:#59534B;
           "
         >
           Customer email
@@ -1526,7 +1533,7 @@ const storeName =
         <td
           style="
             padding:8px 0;
-            color:#6b7280;
+            color:#59534B;
           "
         >
           Provider
@@ -1550,7 +1557,7 @@ const storeName =
         <td
           style="
             padding:8px 0;
-            color:#6b7280;
+            color:#59534B;
           "
         >
           Provider status
@@ -1577,7 +1584,7 @@ const storeName =
         <td
           style="
             padding:8px 0;
-            color:#6b7280;
+            color:#59534B;
           "
         >
           Provider order ID
@@ -1603,7 +1610,7 @@ const storeName =
         margin:28px 0 0;
         font-size:14px;
         line-height:1.6;
-        color:#4b5563;
+        color:#4B453D;
       "
     >
       Review the order and fulfillment provider
@@ -1718,3 +1725,5 @@ export async function sendFulfillmentFailureAlert(
     }
   );
 }
+
+export async function sendAdminOrderNotification(env, order, items) { if (!env.STORE_ADMIN_EMAIL) throw new Error("STORE_ADMIN_EMAIL is not configured"); if (order?.payment_status !== "PAID") throw new Error("Administrative notification requires a paid order"); const provider = getEmailProvider(env); const storeConfig = getStoreConfig(env); const currency = order.currency || "USD"; const subtotal = order.merchandise_subtotal ?? order.subtotal ?? 0; const shipping = order.shipping_amount || 0; const tax = order.tax_amount || 0; const total = order.total ?? subtotal + shipping + tax; const details = [["Order reference",order.order_reference],["Order ID",order.id],["Customer",order.customer_name || "Not available"],["Customer email",order.email || "Not available"],["Payment status",order.payment_status],["Fulfillment provider",order.fulfillment_provider || storeConfig.fulfillmentProvider],["Fulfillment status at notification",order.fulfillment_status || "PENDING"]]; const totals = [["Merchandise",formatMoney(subtotal,currency)],["Shipping",formatMoney(shipping,currency)],["Tax",formatMoney(tax,currency)],["Total",formatMoney(total,currency)]]; const renderRows = rows => rows.map(([label,value]) => `<tr><td style="padding:8px 0;color:#59534B;border-bottom:1px solid #CFC1AE;">${escapeHtml(label)}</td><td align="right" style="padding:8px 0;color:#171717;font-weight:700;overflow-wrap:anywhere;border-bottom:1px solid #CFC1AE;">${escapeHtml(String(value ?? ""))}</td></tr>`).join(""); const content = `<table width="100%" cellpadding="0" cellspacing="0" role="presentation">${renderRows(details)}</table><h2 style="margin-top:28px;font-size:18px;">Order summary</h2><table width="100%" cellpadding="0" cellspacing="0" role="presentation">${buildOrderItemsHtml(items,currency)}</table><h2 style="margin-top:24px;font-size:18px;">Product SKUs</h2><div style="font-size:14px;line-height:1.7;">${items.map(item => `<div>${escapeHtml(item.product_name || "")}: ${escapeHtml(item.sku || "Not available")}</div>`).join("")}</div><table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="margin-top:20px;">${renderRows(totals)}</table><h2 style="margin-top:28px;font-size:18px;">Shipping to</h2><div style="font-size:14px;line-height:1.7;">${buildShippingAddressHtml(order)}</div><p style="margin-top:24px;font-size:13px;color:#59534B;">Payment has been confirmed. Fulfillment is processed independently. Review the current order status before taking manual action.</p>`; const html = buildEmailShell({storeName:storeConfig.name,eyebrow:"Business notification",title:"New paid order",intro:"A new order has been successfully paid through your storefront.",content,footerText:`Internal business notification from ${storeConfig.name}.`}); const text = [storeConfig.name,"","NEW PAID ORDER","",...details.map(([label,value]) => `${label}: ${value}`),"","ORDER SUMMARY",buildOrderItemsText(items,currency),"","PRODUCT SKUS",...items.map(item => `${item.product_name || ""}: ${item.sku || "Not available"}`),"",...totals.map(([label,value]) => `${label}: ${value}`),"","SHIPPING TO",buildShippingAddressText(order),"","Payment confirmed. Fulfillment is processed independently."].join("\n"); return provider.send({from:storeConfig.emailFrom,to:env.STORE_ADMIN_EMAIL,subject:`New paid order - ${order.order_reference}`,html,text},{idempotencyKey:`admin-order-notification/${order.order_reference}`}); }

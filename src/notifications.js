@@ -1,4 +1,7 @@
 export const NOTIFICATION_TYPES = {
+  ADMIN_ORDER_NOTIFICATION:
+    "ADMIN_ORDER_NOTIFICATION",
+
   ORDER_CONFIRMATION:
     "ORDER_CONFIRMATION",
 
@@ -48,21 +51,23 @@ export async function claimOrderNotification(
             created_at,
             updated_at
           )
-        VALUES (
-          ?,
+        SELECT
+          id,
           ?,
           ?,
           'SENDING',
           1,
           CURRENT_TIMESTAMP,
           CURRENT_TIMESTAMP
-        )
+        FROM orders
+        WHERE id = ?
+          AND fulfillment_status <> 'MANUAL_HOLD'
       `
     )
       .bind(
-        orderId,
         type,
-        provider
+        provider,
+        orderId
       )
       .run();
 
@@ -82,7 +87,7 @@ export async function claimOrderNotification(
     );
   } else {
     console.log(
-      "NOTIFICATION ALREADY CLAIMED",
+      "NOTIFICATION NOT CLAIMED",
       {
         orderId,
         type

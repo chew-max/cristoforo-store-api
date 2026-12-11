@@ -1,7 +1,7 @@
 import { reconcileCapturedPayment } from "./reconciliation.js";
 import { verifyGlobalPaymentsSignature } from "./global-payments-signature.js";
 
-export async function handleGlobalPaymentsWebhook(request, env) {
+export async function handleGlobalPaymentsWebhook(request, env, onPaymentConfirmed) {
   const headers = { "Cache-Control": "no-store" };
   const respond = (body, status) => Response.json(body, { status, headers });
 
@@ -29,7 +29,10 @@ export async function handleGlobalPaymentsWebhook(request, env) {
     const order = await env.DB.prepare("SELECT id, order_reference, total, currency, payment_status, transaction_id FROM orders WHERE order_reference = ? LIMIT 1").bind(reference).first();
     if (!order) return respond({ error: "Order not found." }, 404);
     const result = await reconcileCapturedPayment(env, { order, transactionId });
-    if (result.action === "MARKED_PAID" || result.action === "ALREADY_PAID") return respond({ received: true, action: result.action }, 200);
+    if (result.action === "MARKED_PAID" || result.action === "ALREADY_PAID") {
+      await onPaymentConfirmed(order.id);
+      return respond({ received: true, action: result.action }, 200);
+    }
     if (result.action === "UNVERIFIED") return respond({ received: false, action: result.action }, 503);
     return respond({ received: false, action: result.action }, 409);
   } catch (error) {

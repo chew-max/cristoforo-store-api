@@ -2,6 +2,7 @@ import { listPrintifyProducts } from "./fulfillment/printify.js";
 import { getStoreConfig} from "./config/store.js";
 import {
   sendOrderConfirmation,
+  sendAdminOrderNotification,
   sendShippingConfirmation,
   sendDeliveryConfirmation,
   sendFulfillmentFailureAlert
@@ -435,7 +436,7 @@ async function sendShippingConfirmationSafely(
         {
           orderId,
           reason:
-            "Notification already claimed"
+            "Notification claim not granted"
         }
       );
 
@@ -577,7 +578,7 @@ async function sendDeliveryConfirmationSafely(
         {
           orderId,
           reason:
-            "Notification already claimed"
+            "Notification claim not granted"
         }
       );
 
@@ -724,7 +725,7 @@ async function sendFulfillmentFailureAlertSafely(
         {
           orderId,
           reason:
-            "Notification already claimed"
+            "Notification claim not granted"
         }
       );
 
@@ -1418,7 +1419,7 @@ async function sendOrderConfirmationSafely(
         {
           orderId,
           reason:
-            "Notification already claimed"
+            "Notification claim not granted"
         }
       );
 
@@ -1571,6 +1572,254 @@ async function sendOrderConfirmationSafely(
     );
   }
 }
+
+async function sendAdminOrderNotificationSafely(
+  env,
+  orderId
+) {
+
+  if (env.APP_ENV !== "production" || env.PAYMENT_ENV !== "production") {
+    console.log(
+      "ADMIN ORDER NOTIFICATION SUPPRESSED",
+      {
+        orderId,
+        environment: env.APP_ENV
+      }
+    );
+
+    return;
+  }
+  const type =
+    NOTIFICATION_TYPES
+      .ADMIN_ORDER_NOTIFICATION;
+
+  let claimed = false;
+
+  try {
+    const order =
+      await env.DB.prepare(
+        `
+          SELECT
+            id,
+            order_reference,
+			fulfillment_status, fulfillment_provider,
+            email,
+            customer_name,
+            shipping_address1,
+            shipping_address2,
+            shipping_city,
+            shipping_state,
+            shipping_postal_code,
+            shipping_country,
+            merchandise_subtotal,
+            subtotal,
+            shipping_amount,
+            tax_amount,
+            total,
+            currency,
+            payment_status
+          FROM orders
+          WHERE id = ?
+          LIMIT 1
+        `
+      )
+        .bind(orderId)
+        .first();
+
+    if (!order) {
+      throw new Error(
+        "Admin order notification order could not be loaded."
+      );
+    }
+
+    if (
+      order.payment_status !==
+      "PAID"
+    ) {
+      console.log(
+        "ADMIN ORDER NOTIFICATION SKIPPED",
+        {
+          orderId,
+          reason:
+            "Order is not PAID"
+        }
+      );
+
+      return;
+    }
+
+    claimed =
+      await claimOrderNotification(
+        env,
+        {
+          orderId,
+          type,
+          provider:
+            env.EMAIL_PROVIDER ||
+            "resend"
+        }
+      );
+
+    if (!claimed) {
+      console.log(
+        "ADMIN ORDER NOTIFICATION SKIPPED",
+        {
+          orderId,
+          reason:
+            "Notification claim not granted"
+        }
+      );
+
+      return;
+    }
+
+	const itemResult =
+	  await env.DB.prepare(
+		`
+		  SELECT
+			id,
+			order_id,
+			product_id,
+			sku,
+			product_name,
+			color,
+			size,
+			options_json,
+			quantity,
+			unit_price
+		  FROM order_items
+		  WHERE order_id = ?
+		  ORDER BY id ASC
+		`
+	  )
+		.bind(orderId)
+		.all();
+
+		const items =
+		  (itemResult.results || []).map(
+			(item) => {
+			  let options = {};
+
+			  if (item.options_json) {
+				try {
+				  options =
+					JSON.parse(
+					  item.options_json
+					);
+				} catch (error) {
+				console.error(
+				  "INVALID ORDER ITEM OPTIONS JSON",
+				  {
+					orderItemId:
+					  item.id,
+					message:
+					  error?.message ||
+					  String(error)
+				  }
+				);
+				}
+			  }
+
+			  /*
+			   * Backward compatibility
+			   * for orders created before
+			   * options_json existed.
+			   */
+			if (
+			  Object.keys(options).length === 0
+			) {
+			  if (item.color) {
+				options.color =
+				  item.color;
+			  }
+
+			  if (item.size) {
+				options.size =
+				  item.size;
+			  }
+			}
+
+			  return {
+				...item,
+				options
+			  };
+			}
+		  );
+
+    if (items.length === 0) {
+      throw new Error(
+        "Admin order notification has no order items."
+      );
+    }
+
+    const result =
+      await sendAdminOrderNotification(
+        env,
+        order,
+        items
+      );
+
+    await markNotificationSent(
+      env,
+      {
+        orderId,
+        type,
+        providerMessageId:
+          result?.id || null
+      }
+    );
+
+    console.log(
+      "ADMIN ORDER NOTIFICATION SENT",
+      {
+        orderId:
+          order.id,
+        reference:
+          order.order_reference
+      }
+    );
+  } catch (error) {
+    if (claimed) {
+      try {
+        await markNotificationFailed(
+          env,
+          {
+            orderId,
+            type,
+            error
+          }
+        );
+      } catch (
+        notificationError
+      ) {
+        console.error(
+          "NOTIFICATION FAILURE STATE ERROR",
+          {
+            orderId,
+            type,
+            message:
+              notificationError
+                ?.message ||
+              String(
+                notificationError
+              )
+          }
+        );
+      }
+    }
+
+    console.error(
+      "ADMIN ORDER NOTIFICATION ERROR",
+      {
+        orderId,
+        message:
+          error?.message ||
+          String(error)
+      }
+    );
+  }
+}
+
 async function persistFulfillmentResult(
   env,
   orderId,
@@ -1671,6 +1920,25 @@ async function persistFulfillmentResult(
 
   return result;
 }
+async function runPostPaymentTasks(env, orderId, ctx) {
+  const tasks = Promise.allSettled([
+    attemptFulfillment(env, orderId),
+    sendOrderConfirmationSafely(env, orderId),
+    sendAdminOrderNotificationSafely(env, orderId)
+  ]).then(results => {
+    results.forEach((result, index) => {
+      if (result.status === 'rejected') {
+        console.error('POST PAYMENT TASK FAILED', { orderId, task: ['fulfillment', 'customer-notification', 'admin-notification'][index], message: result.reason?.message || String(result.reason) });
+      }
+    });
+  });
+  if (ctx?.waitUntil) {
+    ctx.waitUntil(tasks);
+  } else {
+    await tasks;
+  }
+}
+
 async function attemptFulfillment(env, orderId, recoveryCutoff = null) {
   if (env.APP_ENV !== "production" || env.PAYMENT_ENV !== "production") {
     console.log(
@@ -2473,7 +2741,7 @@ export default {
        CORS
        ===================================================== */
 
-    if (request.method === "POST" && url.pathname === "/api/webhooks/global-payments") { return handleGlobalPaymentsWebhook(request, env); }
+    if (request.method === "POST" && url.pathname === "/api/webhooks/global-payments") { return handleGlobalPaymentsWebhook(request, env, orderId => runPostPaymentTasks(env, orderId, ctx)); }
 
     if (
       request.method === "OPTIONS"
@@ -3766,21 +4034,7 @@ export default {
                   }
                 );
 
-                if (
-                  ctx?.waitUntil
-                ) {
-                  ctx.waitUntil(
-                    attemptFulfillment(
-                      env,
-                      order.id
-                    )
-                  );
-                } else {
-                  await attemptFulfillment(
-                    env,
-                    order.id
-                  );
-                }
+                await runPostPaymentTasks(env, order.id, ctx);
 				const successUrl =
 				  new URL(
 					storeConfig.successUrl
@@ -3838,32 +4092,7 @@ export default {
               }
             );
 
-			if (ctx?.waitUntil) {
-			  ctx.waitUntil(
-				attemptFulfillment(
-				  env,
-				  order.id
-				)
-			  );
-
-			  ctx.waitUntil(
-				sendOrderConfirmationSafely(
-				  env,
-				  order.id
-				)
-			  );
-			} else {
-			  await Promise.allSettled([
-				attemptFulfillment(
-				  env,
-				  order.id
-				),
-				sendOrderConfirmationSafely(
-				  env,
-				  order.id
-				)
-			  ]);
-			}
+			await runPostPaymentTasks(env, order.id, ctx);
 
 			const successUrl =
 			  new URL(
@@ -3947,21 +4176,7 @@ export default {
 			  }
 			);
 
-                if (
-                  ctx?.waitUntil
-                ) {
-                  ctx.waitUntil(
-                    attemptFulfillment(
-                      env,
-                      order.id
-                    )
-                  );
-                } else {
-                  await attemptFulfillment(
-                    env,
-                    order.id
-                  );
-                }
+                await runPostPaymentTasks(env, order.id, ctx);
 
 				const successUrl =
 				  new URL(
