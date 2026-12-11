@@ -1,3 +1,5 @@
+import { recoverCheckout } from "./payments/checkout-recovery.js";
+import { discoverPaymentTransaction, reconcileCapturedPayment } from "./payments/reconciliation.js";
 import { listPrintifyProducts } from "./fulfillment/printify.js";
 import { getStoreConfig} from "./config/store.js";
 import {
@@ -12,6 +14,7 @@ import { calculateFloridaTax } from "./tax/florida.js";
 import { calculateShipping } from "./shipping.js";
 import {
   createHostedPaymentPage,
+  getHostedPaymentPageById,
   verifyTransactionByReference, reverseTransaction, evaluateCardVerification, decideCapturedPaymentAction
 } from "./global-payments.js";
 import { handleGlobalPaymentsWebhook } from "./payments/global-payments-webhook.js";
@@ -3340,6 +3343,18 @@ export default {
           );
         }
 
+        if (typeof hpp.id !== "string" || !hpp.id.trim()) {
+          throw new Error("Global Payments payment link ID missing.");
+        }
+
+        const linkExpiration = typeof hpp.expiration_date === "string" && Number.isFinite(Date.parse(hpp.expiration_date)) ? new Date(hpp.expiration_date).toISOString() : null;
+
+        const linkUpdate = await env.DB.prepare("UPDATE orders SET payment_link_id = ?, payment_link_expires_at = ?, updated_at = CURRENT_TIMESTAMP WHERE order_reference = ? AND payment_status = 'PENDING' AND payment_link_id IS NULL").bind(hpp.id, linkExpiration, reference).run();
+
+        if (linkUpdate.meta?.changes !== 1) {
+          throw new Error("Unable to persist payment link tracking.");
+        }
+
 			return jsonResponse(
 			  {
 				checkoutUrl:
@@ -3427,6 +3442,23 @@ export default {
       } catch (error) {
         console.error("PRINTIFY PRODUCT DIAGNOSTIC ERROR", { message: error?.message || String(error) });
         return jsonResponse({ error: "PRINTIFY_PRODUCT_LOOKUP_FAILED", message: "Unable to retrieve Printify products." }, 500, corsHeaders);
+      }
+    }
+
+    if (request.method === 'POST' && url.pathname === '/api/checkout/recover') {
+      const headers = { ...corsHeaders, 'Cache-Control': 'no-store' };
+      let body;
+      try { body = await request.json(); } catch { return jsonResponse({ action: 'INVALID_INPUT' }, 400, headers); }
+      const token = body?.statusToken;
+      if (typeof token !== 'string' || token.length < 32 || token.length > 200) return jsonResponse({ action: 'ORDER_NOT_FOUND' }, 404, headers);
+      try {
+        const order = await env.DB.prepare('SELECT id, order_reference, payment_status, transaction_id, total, currency, payment_link_id, payment_link_expires_at FROM orders WHERE customer_status_token = ? LIMIT 1').bind(token).first();
+        if (!order) return jsonResponse({ action: 'ORDER_NOT_FOUND' }, 404, headers);
+        const result = await recoverCheckout(env, order);
+        if (result.action === 'PAID') await runPostPaymentTasks(env, order.id, ctx);
+        return jsonResponse({ action: result.action, orderReference: order.order_reference }, 200, headers);
+      } catch (error) {
+        return jsonResponse({ action: 'UNVERIFIED' }, 503, headers);
       }
     }
 

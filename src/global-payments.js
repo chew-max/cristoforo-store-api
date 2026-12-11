@@ -568,7 +568,7 @@ export function getGpDuplicateResourceId(
     : null;
 }
 
-async function getHostedPaymentPageById(
+export async function getHostedPaymentPageById(
   env,
   linkId
 ) {

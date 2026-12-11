@@ -16,11 +16,22 @@ export async function reconcileCapturedPayment(env, { order, transactionId }) {
 }
 
 export async function discoverPaymentTransaction(env, reference) {
-  if (typeof reference !== "string" || !reference.trim()) return { action: "INVALID_INPUT" };
-  const result = await getTransactionByReference(env, reference);
-  const transactions = Array.isArray(result?.transactions) ? result.transactions : [];
-  const matching = transactions.filter(transaction => transaction?.reference === reference && typeof transaction?.id === "string" && transaction.id.length > 0);
-  if (matching.length === 0) return { action: "NOT_FOUND" };
-  if (matching.length !== 1) return { action: "AMBIGUOUS" };
-  return { action: "FOUND", transactionId: matching[0].id };
+  if (typeof reference !== 'string' || !reference.trim()) return { action: 'INVALID_INPUT' };
+  let result;
+  try {
+    result = await getTransactionByReference(env, reference);
+  } catch (error) {
+    return { action: 'UNVERIFIED' };
+  }
+  if (!Array.isArray(result?.transactions)) return { action: 'UNVERIFIED' };
+  const transactions = result.transactions;
+  const count = result.total_record_count;
+  if (result.current_page_size !== undefined && result.current_page_size !== transactions.length) return { action: 'UNVERIFIED' };
+  if (result.paging !== undefined && result.paging?.page !== 1) return { action: 'UNVERIFIED' };
+  if (!Number.isSafeInteger(count) || count < 0 || count !== transactions.length) return { action: 'UNVERIFIED' };
+  if (transactions.some(t => !t || typeof t.reference !== 'string' || !t.reference.trim() || typeof t.id !== 'string' || !t.id.trim())) return { action: 'UNVERIFIED' };
+  const matching = transactions.filter(t => t.reference === reference);
+  if (matching.length === 0) return { action: 'NOT_FOUND' };
+  if (matching.length !== 1) return { action: 'AMBIGUOUS' };
+  return { action: 'FOUND', transactionId: matching[0].id };
 }
