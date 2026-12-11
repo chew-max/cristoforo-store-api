@@ -4936,7 +4936,7 @@ export const catalogProducts = [
   "variants": [
     {
       "sku": "SCT-045-BLACK-M",
-      "price": 1,
+      "price": 4999,
       "options": {
         "color": "Black",
         "size": "M"
@@ -4949,7 +4949,7 @@ export const catalogProducts = [
     },
     {
       "sku": "SCT-045-BLACK-S",
-      "price": 1,
+      "price": 4999,
       "options": {
         "size": "S",
         "color": "Black"
@@ -4962,7 +4962,7 @@ export const catalogProducts = [
     },
     {
       "sku": "SCT-045-BLACK-L",
-      "price": 1,
+      "price": 4999,
       "options": {
         "color": "Black",
         "size": "L"
@@ -4975,7 +4975,7 @@ export const catalogProducts = [
     },
     {
       "sku": "SCT-045-BLACK-XL",
-      "price": 1,
+      "price": 4999,
       "options": {
         "color": "Black",
         "size": "XL"
@@ -4988,7 +4988,7 @@ export const catalogProducts = [
     },
     {
       "sku": "SCT-045-BLACK-2XL",
-      "price": 1,
+      "price": 4999,
       "options": {
         "color": "Black",
         "size": "2XL"
