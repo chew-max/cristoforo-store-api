@@ -5000,6 +5000,219 @@ export const catalogProducts = [
       }
     }
   ]
+},
+{
+  "id": "SCT-046",
+  "name": "S.CRISTOFORO - FEDE E FORZA SUNFADE PANELED BARREL LEG SWEATPANTS",
+  "variants": [
+    {
+      "sku": "SCT-046-BLACK-S",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b241576602d53301f0ecf46",
+        "variantId": 103932
+      }
+    },
+    {
+      "sku": "SCT-046-BLACK-M",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b241576602d53301f0ecf46",
+        "variantId": 103933
+      }
+    },
+    {
+      "sku": "SCT-046-BLACK-L",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b241576602d53301f0ecf46",
+        "variantId": 103934
+      }
+    },
+    {
+      "sku": "SCT-046-BLACK-XL",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b241576602d53301f0ecf46",
+        "variantId": 103935
+      }
+    },
+    {
+      "sku": "SCT-046-BLACK-2XL",
+      "price": 3999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b241576602d53301f0ecf46",
+        "variantId": 103936
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-047",
+  "name": "CRISTOFORO - FEDE E FORZA SUNFADE HOODIE & PANEL PANTS SET",
+  "variants": [
+    {
+      "sku": "SCT-047-BLACK-S",
+      "price": 9999,
+      "options": {
+        "color": "Black",
+        "size": "S"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242145d626a527c6076787",
+        "variantId": 103932
+      }
+    },
+    {
+      "sku": "SCT-047-BLACK-M",
+      "price": 9999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242145d626a527c6076787",
+        "variantId": 103933
+      }
+    },
+    {
+      "sku": "SCT-047-BLACK-L",
+      "price": 9999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242145d626a527c6076787",
+        "variantId": 103934
+      }
+    },
+    {
+      "sku": "SCT-047-BLACK-XL",
+      "price": 9999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242145d626a527c6076787",
+        "variantId": 103935
+      }
+    },
+    {
+      "sku": "SCT-047-BLACK-2XL",
+      "price": 9999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242145d626a527c6076787",
+        "variantId": 103936
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-048",
+  "name": "S. CRISTOFORO - MEMENTO MORI THORNBOUND GUARDIAN SNOW WASH TEE",
+  "variants": [
+    {
+      "sku": "SCT-048-BLACK-M",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242b4ebcfacd78de0f6244",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-048-BLACK-S",
+      "price": 4999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242b4ebcfacd78de0f6244",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-048-BLACK-L",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242b4ebcfacd78de0f6244",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-048-BLACK-XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242b4ebcfacd78de0f6244",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-048-BLACK-2XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b242b4ebcfacd78de0f6244",
+        "variantId": 12128
+      }
+    }
+  ]
 }
 
 ];
