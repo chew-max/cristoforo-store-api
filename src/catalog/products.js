@@ -5284,6 +5284,44 @@ export const catalogProducts = [
       }
     }
   ]
+},
+{
+  "id": "SCT-050",
+  "name": "S.CRISTOFORO - EST. MMXXVI SIGNATURE TRUCKER CAP",
+  "variants": [
+    {
+      "sku": "SCT-050-BLACK-ONE-SIZE",
+      "price": 3999,
+      "options": {
+        "size": "One size",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b25895bd761599a4906772a",
+        "variantId": 118542
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-051",
+  "name": "S.CRISTOFORO - SIGNATURE EMBROIDERED BEANIE",
+  "variants": [
+    {
+      "sku": "SCT-051-GOLD-ONE-SIZE",
+      "price": 3999,
+      "options": {
+        "color": "Gold",
+        "size": "One size"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b258c7dbc3bcad53d0ddf54",
+        "variantId": 119216
+      }
+    }
+  ]
 }
 
 ];
