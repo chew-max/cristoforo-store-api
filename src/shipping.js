@@ -7,6 +7,21 @@ import {
 } from "./fulfillment/printify.js";
 
 
+function isFreeShippingEligible(env, merchandiseSubtotal) {
+  const enabled = String(env?.ENABLE_FREE_SHIPPING ?? "false").trim().toLowerCase() === "true";
+  const rawThreshold = String(env?.FREE_SHIPPING_THRESHOLD_CENTS ?? "").trim();
+  const threshold = Number(rawThreshold);
+
+  return (
+    enabled &&
+    /^[0-9]+$/.test(rawThreshold) &&
+    Number.isSafeInteger(threshold) &&
+    threshold >= 0 &&
+    Number.isSafeInteger(merchandiseSubtotal) &&
+    merchandiseSubtotal > threshold
+  );
+}
+
 function prepareShippingItems(
   cartItems
 ) {
@@ -64,7 +79,8 @@ function prepareShippingItems(
 export async function calculateShipping(
   env,
   customer,
-  cartItems
+  cartItems,
+  merchandiseSubtotal
 ) {
 
   if (
@@ -154,7 +170,7 @@ export async function calculateShipping(
       "standard",
 
     amount:
-      env.ENABLE_FREE_SHIPPING === "true" ? 0 : standard,
+      isFreeShippingEligible(env, merchandiseSubtotal) ? 0 : standard,
 
     availableMethods:
       quote

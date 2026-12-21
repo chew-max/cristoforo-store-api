@@ -3104,7 +3104,8 @@ export default {
           await calculateShipping(
             env,
             shippingCustomer,
-            validatedItems
+            validatedItems,
+            merchandiseSubtotal
           );
 
         const shippingAmount =

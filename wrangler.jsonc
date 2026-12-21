@@ -13,7 +13,8 @@
 	"upload_source_maps": true,
 	"vars": {
 		"APP_ENV": "production",
-		"ENABLE_FREE_SHIPPING": "false",
+		"ENABLE_FREE_SHIPPING": "true",
+		"FREE_SHIPPING_THRESHOLD_CENTS": "5000",
 		"PAYMENT_ENV": "production",
 		"EMAIL_PROVIDER": "resend",
 		"STORE_NAME": "House of Cristoforo",
@@ -46,6 +47,8 @@
 			"vars": {
 				"APP_ENV": "sandbox",
 				"PAYMENT_ENV": "sandbox",
+				"ENABLE_FREE_SHIPPING": "true",
+				"FREE_SHIPPING_THRESHOLD_CENTS": "5000",
 				"EMAIL_PROVIDER": "resend",
 				"STORE_NAME": "House of Cristoforo Sandbox",
 				"STORE_EMAIL_FROM": "House of Cristoforo <onboarding@resend.dev>",
