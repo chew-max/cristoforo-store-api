@@ -1,3 +1,5 @@
+import { isProductDisabled } from "../src/catalog/disabled-products.js";
+
 import fs from "node:fs";
 import path from "node:path";
 
@@ -238,14 +240,18 @@ function buildStorefrontCatalog() {
     const product
     of catalogProducts
   ) {
+    const variants = isProductDisabled(product.id)
+      ? product.variants.map((variant) => ({ ...variant, available: false }))
+      : product.variants;
+
     const optionNames =
       getOptionNames(
-        product.variants
+        variants
       );
 
     const minimumPrice =
       getProductBasePrice(
-        product.variants
+        variants
       );
 
     output[
@@ -270,19 +276,19 @@ function buildStorefrontCatalog() {
 
       option_values:
         buildOptionValues(
-          product.variants,
+          variants,
           optionNames
         ),
 
       variant_index:
         buildVariantIndex(
-          product.variants,
+          variants,
           optionNames
         ),
 
       variants:
         buildPublicVariants(
-          product.variants
+          variants
         )
     };
   }

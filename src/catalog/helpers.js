@@ -1,3 +1,5 @@
+import { isProductDisabled } from "./disabled-products.js";
+
 import {
   catalogProducts
 } from "./products.js";
@@ -25,6 +27,10 @@ export function buildSkuCatalog() {
       ] = {
         productId:
           product.id,
+
+        available:
+          !isProductDisabled(product.id) &&
+          (typeof variant.available === "boolean" ? variant.available : Boolean(variant.fulfillment)),
 
         name:
           product.name,

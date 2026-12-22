@@ -3016,6 +3016,17 @@ export default {
             );
           }
 
+          if (product.available === false) {
+            return jsonResponse(
+              {
+                error:
+                  `Product is no longer available: ${item.sku}`
+              },
+              400,
+              corsHeaders
+            );
+          }
+
           if (
             product.productId !==
             item.productId
