@@ -5322,6 +5322,762 @@ export const catalogProducts = [
       }
     }
   ]
+},
+{
+  "id": "SCT-052",
+  "name": "S. CRISTOFORO — SIGNATURE HERITAGE TRUCKER CAP",
+  "variants": [
+    {
+      "sku": "SCT-052-BLACK-ONE-SIZE",
+      "price": 3999,
+      "options": {
+        "size": "One size",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b299716e081b989a208d121",
+        "variantId": 118542
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-053",
+  "name": "S. CRISTOFORO — HOC MOTORSPORT HERITAGE TRUCKER CAP",
+  "variants": [
+    {
+      "sku": "SCT-053-KELLY-WHITE-KELLY-ONE-SIZE",
+      "price": 3999,
+      "options": {
+        "size": "One size",
+        "color": "Kelly/ White/ Kelly"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2c20b9b523aa2839054e76",
+        "variantId": 243676
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-054",
+  "name": "S. CRISTOFORO — SUENO DE AMOR WOMEN'S SLIM CROP TEE",
+  "variants": [
+    {
+      "sku": "SCT-054-WHITE-S",
+      "price": 2999,
+      "options": {
+        "size": "S",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d3179481625d8880defed",
+        "variantId": 12102
+      }
+    },
+    {
+      "sku": "SCT-054-WHITE-XL",
+      "price": 2999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d3179481625d8880defed",
+        "variantId": 12103
+      }
+    },
+    {
+      "sku": "SCT-054-WHITE-L",
+      "price": 2999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d3179481625d8880defed",
+        "variantId": 12100
+      }
+    },
+    {
+      "sku": "SCT-054-WHITE-M",
+      "price": 2999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d3179481625d8880defed",
+        "variantId": 12101
+      }
+    },
+    {
+      "sku": "SCT-054-WHITE-2XL",
+      "price": 2999,
+      "options": {
+        "size": "2XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d3179481625d8880defed",
+        "variantId": 12104
+      }
+    },
+    {
+      "sku": "SCT-054-WHITE-3XL",
+      "price": 2999,
+      "options": {
+        "color": "White",
+        "size": "3XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d3179481625d8880defed",
+        "variantId": 12105
+      }
+    },
+    {
+      "sku": "SCT-054-WHITE-4XL",
+      "price": 2999,
+      "options": {
+        "size": "4XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d3179481625d8880defed",
+        "variantId": 24031
+      }
+    },
+    {
+      "sku": "SCT-054-WHITE-5XL",
+      "price": 2999,
+      "options": {
+        "size": "5XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d3179481625d8880defed",
+        "variantId": 24164
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-055",
+  "name": "S. CRISTOFORO — FEDE FORZA PROPOSITO HIGH WAIST SHORTS BLACK",
+  "variants": [
+    {
+      "sku": "SCT-055-BRUSHED-FAUX-SUEDE-XS",
+      "price": 2999,
+      "options": {
+        "size": "XS",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d32e343e6cb4e530017b9",
+        "variantId": 86201
+      }
+    },
+    {
+      "sku": "SCT-055-BRUSHED-FAUX-SUEDE-S",
+      "price": 2999,
+      "options": {
+        "size": "S",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d32e343e6cb4e530017b9",
+        "variantId": 86202
+      }
+    },
+    {
+      "sku": "SCT-055-BRUSHED-FAUX-SUEDE-M",
+      "price": 2999,
+      "options": {
+        "size": "M",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d32e343e6cb4e530017b9",
+        "variantId": 86203
+      }
+    },
+    {
+      "sku": "SCT-055-BRUSHED-FAUX-SUEDE-L",
+      "price": 2999,
+      "options": {
+        "size": "L",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d32e343e6cb4e530017b9",
+        "variantId": 86204
+      }
+    },
+    {
+      "sku": "SCT-055-BRUSHED-FAUX-SUEDE-XL",
+      "price": 2999,
+      "options": {
+        "size": "XL",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d32e343e6cb4e530017b9",
+        "variantId": 86205
+      }
+    },
+    {
+      "sku": "SCT-055-BRUSHED-FAUX-SUEDE-2XL",
+      "price": 2999,
+      "options": {
+        "size": "2XL",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d32e343e6cb4e530017b9",
+        "variantId": 86206
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-056",
+  "name": "S. CRISTOFORO —  SUENO DE AMOR WOMEN'S SLIM CROP TEE BLACK",
+  "variants": [
+    {
+      "sku": "SCT-056-BLACK-M",
+      "price": 2999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d34aa5a1b2f2c3208783a",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-056-BLACK-S",
+      "price": 2999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d34aa5a1b2f2c3208783a",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-056-BLACK-L",
+      "price": 2999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d34aa5a1b2f2c3208783a",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-056-BLACK-XL",
+      "price": 2999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d34aa5a1b2f2c3208783a",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-056-BLACK-2XL",
+      "price": 2999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d34aa5a1b2f2c3208783a",
+        "variantId": 12128
+      }
+    },
+    {
+      "sku": "SCT-056-BLACK-3XL",
+      "price": 2999,
+      "options": {
+        "size": "3XL",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d34aa5a1b2f2c3208783a",
+        "variantId": 12129
+      }
+    },
+    {
+      "sku": "SCT-056-BLACK-4XL",
+      "price": 2999,
+      "options": {
+        "color": "Black",
+        "size": "4XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d34aa5a1b2f2c3208783a",
+        "variantId": 24039
+      }
+    },
+    {
+      "sku": "SCT-056-BLACK-5XL",
+      "price": 2999,
+      "options": {
+        "color": "Black",
+        "size": "5XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d34aa5a1b2f2c3208783a",
+        "variantId": 24171
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-057",
+  "name": "S. CRISTOFORO — FEDE FORZA PROPOSITO HIGH WAIST SHORTS WHITE",
+  "variants": [
+    {
+      "sku": "SCT-057-BRUSHED-FAUX-SUEDE-XS",
+      "price": 2999,
+      "options": {
+        "size": "XS",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d35bda6981ed446088007",
+        "variantId": 86201
+      }
+    },
+    {
+      "sku": "SCT-057-BRUSHED-FAUX-SUEDE-S",
+      "price": 2999,
+      "options": {
+        "size": "S",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d35bda6981ed446088007",
+        "variantId": 86202
+      }
+    },
+    {
+      "sku": "SCT-057-BRUSHED-FAUX-SUEDE-M",
+      "price": 2999,
+      "options": {
+        "size": "M",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d35bda6981ed446088007",
+        "variantId": 86203
+      }
+    },
+    {
+      "sku": "SCT-057-BRUSHED-FAUX-SUEDE-L",
+      "price": 2999,
+      "options": {
+        "size": "L",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d35bda6981ed446088007",
+        "variantId": 86204
+      }
+    },
+    {
+      "sku": "SCT-057-BRUSHED-FAUX-SUEDE-XL",
+      "price": 2999,
+      "options": {
+        "size": "XL",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d35bda6981ed446088007",
+        "variantId": 86205
+      }
+    },
+    {
+      "sku": "SCT-057-BRUSHED-FAUX-SUEDE-2XL",
+      "price": 2999,
+      "options": {
+        "size": "2XL",
+        "material": "Brushed Faux Suede"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d35bda6981ed446088007",
+        "variantId": 86206
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-058",
+  "name": "S. CRISTOFORO —SIGNATURE CREST LAYERED YOGA TANK",
+  "variants": [
+    {
+      "sku": "SCT-058-WHITE-S",
+      "price": 2999,
+      "options": {
+        "size": "S",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d36e678bc798d8e0f3a35",
+        "variantId": 12102
+      }
+    },
+    {
+      "sku": "SCT-058-WHITE-XL",
+      "price": 2999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d36e678bc798d8e0f3a35",
+        "variantId": 12103
+      }
+    },
+    {
+      "sku": "SCT-058-WHITE-L",
+      "price": 2999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d36e678bc798d8e0f3a35",
+        "variantId": 12100
+      }
+    },
+    {
+      "sku": "SCT-058-WHITE-M",
+      "price": 2999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d36e678bc798d8e0f3a35",
+        "variantId": 12101
+      }
+    },
+    {
+      "sku": "SCT-058-WHITE-2XL",
+      "price": 2999,
+      "options": {
+        "size": "2XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d36e678bc798d8e0f3a35",
+        "variantId": 12104
+      }
+    },
+    {
+      "sku": "SCT-058-WHITE-3XL",
+      "price": 2999,
+      "options": {
+        "color": "White",
+        "size": "3XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d36e678bc798d8e0f3a35",
+        "variantId": 12105
+      }
+    },
+    {
+      "sku": "SCT-058-WHITE-4XL",
+      "price": 2999,
+      "options": {
+        "size": "4XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d36e678bc798d8e0f3a35",
+        "variantId": 24031
+      }
+    },
+    {
+      "sku": "SCT-058-WHITE-5XL",
+      "price": 2999,
+      "options": {
+        "size": "5XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d36e678bc798d8e0f3a35",
+        "variantId": 24164
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-059",
+  "name": "S. CRISTOFORO — FEDE · FORZA · PROPOSITO ACTIVEWEAR SET",
+  "variants": [
+    {
+      "sku": "SCT-059-WHITE-S",
+      "price": 4999,
+      "options": {
+        "size": "S",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d388f9cc42d27640060b6",
+        "variantId": 12102
+      }
+    },
+    {
+      "sku": "SCT-059-WHITE-XL",
+      "price": 4999,
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d388f9cc42d27640060b6",
+        "variantId": 12103
+      }
+    },
+    {
+      "sku": "SCT-059-WHITE-L",
+      "price": 4999,
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d388f9cc42d27640060b6",
+        "variantId": 12100
+      }
+    },
+    {
+      "sku": "SCT-059-WHITE-M",
+      "price": 4999,
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d388f9cc42d27640060b6",
+        "variantId": 12101
+      }
+    },
+    {
+      "sku": "SCT-059-WHITE-2XL",
+      "price": 4999,
+      "options": {
+        "size": "2XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d388f9cc42d27640060b6",
+        "variantId": 12104
+      }
+    },
+    {
+      "sku": "SCT-059-WHITE-3XL",
+      "price": 4999,
+      "options": {
+        "color": "White",
+        "size": "3XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d388f9cc42d27640060b6",
+        "variantId": 12105
+      }
+    },
+    {
+      "sku": "SCT-059-WHITE-4XL",
+      "price": 4999,
+      "options": {
+        "size": "4XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d388f9cc42d27640060b6",
+        "variantId": 24031
+      }
+    },
+    {
+      "sku": "SCT-059-WHITE-5XL",
+      "price": 4999,
+      "options": {
+        "size": "5XL",
+        "color": "White"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d388f9cc42d27640060b6",
+        "variantId": 24164
+      }
+    }
+  ]
+},
+{
+  "id": "SCT-060",
+  "name": "S. CRISTOFORO — SIGNATURE MONOGRAM ACGTIVEWEAR SET BLACK",
+  "variants": [
+    {
+      "sku": "SCT-060-BLACK-M",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d41a043e6cb4e53002152",
+        "variantId": 12125
+      }
+    },
+    {
+      "sku": "SCT-060-BLACK-S",
+      "price": 4999,
+      "options": {
+        "size": "S",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d41a043e6cb4e53002152",
+        "variantId": 12126
+      }
+    },
+    {
+      "sku": "SCT-060-BLACK-L",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d41a043e6cb4e53002152",
+        "variantId": 12124
+      }
+    },
+    {
+      "sku": "SCT-060-BLACK-XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d41a043e6cb4e53002152",
+        "variantId": 12127
+      }
+    },
+    {
+      "sku": "SCT-060-BLACK-2XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d41a043e6cb4e53002152",
+        "variantId": 12128
+      }
+    },
+    {
+      "sku": "SCT-060-BLACK-3XL",
+      "price": 4999,
+      "options": {
+        "size": "3XL",
+        "color": "Black"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d41a043e6cb4e53002152",
+        "variantId": 12129
+      }
+    },
+    {
+      "sku": "SCT-060-BLACK-4XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "4XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d41a043e6cb4e53002152",
+        "variantId": 24039
+      }
+    },
+    {
+      "sku": "SCT-060-BLACK-5XL",
+      "price": 4999,
+      "options": {
+        "color": "Black",
+        "size": "5XL"
+      },
+      "fulfillment": {
+        "provider": "printify",
+        "productId": "6b2d41a043e6cb4e53002152",
+        "variantId": 24171
+      }
+    }
+  ]
 }
 
 ];
