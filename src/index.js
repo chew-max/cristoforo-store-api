@@ -1,3 +1,4 @@
+import { handleInstagramFeed } from "./instagram/feed.js";
 import { recoverCheckout } from "./payments/checkout-recovery.js";
 import { discoverPaymentTransaction, reconcileCapturedPayment } from "./payments/reconciliation.js";
 import { listPrintifyProducts } from "./fulfillment/printify.js";
@@ -2777,6 +2778,11 @@ export default {
         200,
         corsHeaders
       );
+    }
+
+    /* Instagram Feed */
+    if (request.method === "GET" && url.pathname === "/api/instagram/feed") {
+      return handleInstagramFeed(request, env, ctx, corsHeaders);
     }
 
     /* =====================================================

@@ -13,6 +13,11 @@
 	"upload_source_maps": true,
 	"vars": {
 		"APP_ENV": "production",
+		"ENABLE_INSTAGRAM_FEED": "false",
+		"INSTAGRAM_ACCOUNT_ID": "17841480780959811",
+		"INSTAGRAM_GRAPH_API_VERSION": "v27.0",
+		"INSTAGRAM_FEED_LIMIT": "6",
+		"INSTAGRAM_CACHE_TTL_SECONDS": "900",
 		"ENABLE_FREE_SHIPPING": "true",
 		"FREE_SHIPPING_THRESHOLD_CENTS": "5000",
 		"PAYMENT_ENV": "production",
@@ -46,6 +51,11 @@
 			"name": "cristoforo-store-api-sandbox",
 			"vars": {
 				"APP_ENV": "sandbox",
+				"ENABLE_INSTAGRAM_FEED": "true",
+				"INSTAGRAM_ACCOUNT_ID": "17841480780959811",
+				"INSTAGRAM_GRAPH_API_VERSION": "v27.0",
+				"INSTAGRAM_FEED_LIMIT": "6",
+				"INSTAGRAM_CACHE_TTL_SECONDS": "900",
 				"PAYMENT_ENV": "sandbox",
 				"ENABLE_FREE_SHIPPING": "true",
 				"FREE_SHIPPING_THRESHOLD_CENTS": "5000",
